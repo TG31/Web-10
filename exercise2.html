@@ -1,1 +1,49 @@
-   <!-- Write your code here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 2</title>
+
+    <style>
+      #menu {
+        display: none;
+        margin-top: 10px;
+        padding: 15px;
+      }
+
+      #toggler {
+        width: 100px;
+        height: 30px;
+      }
+
+      #menu.active {
+        display: block;
+      }
+
+      #toggler:active {
+        background-color: lightblue;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="toggler">Toggle Menu</button>
+
+    <div id="menu">
+      <p>Menu item 1</p>
+
+      <p>Menu item 2</p>
+
+      <p>Menu item 3</p>
+    </div>
+
+    <script>
+      const toggler = document.getElementById("toggler");
+      const menu = document.getElementById("menu");
+
+      toggler.addEventListener("click", () => {
+        menu.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
