@@ -1,1 +1,52 @@
-        <!-- Write your code here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 1</title>
+
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        margin: 60px 0px 0px 0px;
+      }
+      #rotating {
+        display: flex;
+        background-color: green;
+        width: 200px;
+        height: 200px;
+        cursor: pointer;
+        font-family: sans-serif;
+        align-items: center;
+        justify-content: center !important;
+        color: #ffffff;
+      }
+
+      #rotating.active {
+        animation: rotate 1s linear infinite;
+      }
+
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="rotating">Double click me</div>
+
+    <script>
+      const rotating = document.getElementById("rotating");
+
+      rotating.addEventListener("dblclick", () => {
+        rotating.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
